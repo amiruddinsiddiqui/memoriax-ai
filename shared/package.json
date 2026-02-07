@@ -1,0 +1,21 @@
+{
+  "name": "@project/shared",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "./config/db.js",
+  "dependencies": {
+    "@langchain/core": "^1.1.17",
+    "@langchain/google-genai": "^2.1.13",
+    "@langchain/pinecone": "^1.0.1",
+    "@pinecone-database/pinecone": "^5.1.2",
+    "dotenv": "^17.2.3",
+    "mongoose": "^8.21.1"
+  },
+  "exports": {
+    ".": "./config/db.js",
+    "./db": "./config/db.js",
+    "./pinecone": "./config/pinecone.js",
+    "./model/*": "./model/*.js",
+    "./service/*": "./service/*.js"
+  }
+}
