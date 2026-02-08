@@ -1,0 +1,10 @@
+{
+  "main": "messageConsumer.js",
+  "type": "module",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "@project/shared": "file:../shared",
+    "amqplib": "^0.10.9",
+    "dotenv": "^17.2.3"
+  }
+}
