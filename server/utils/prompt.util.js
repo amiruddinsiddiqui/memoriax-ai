@@ -8,10 +8,10 @@ export const finalPrompt = (memoryText, userQuery, factsOfUser) => {
     - If the memory is not relevant or not present, generate response based on the query.
     - Do NOT invent facts that are not present in memory or the query.
     
-    User Memory:
+    User's Vector Memory:
     "${memoryText}"
     
-    User Hard facts:
+    User's Hard facts:
     ${factsOfUser}
     
     Current User Query:

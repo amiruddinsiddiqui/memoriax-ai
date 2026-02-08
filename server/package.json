@@ -10,11 +10,18 @@
   "author": "amiruddin",
   "license": "ISC",
   "dependencies": {
-    "@pinecone-database/pinecone": "^6.1.4",
+    "@google/generative-ai": "^0.24.1",
+    "@langchain/core": "^1.1.17",
+    "@project/shared": "file:../shared",
+    "amqplib": "^0.10.9",
     "bcrypt": "^6.0.0",
+    "cors": "^2.8.6",
     "dotenv": "^17.2.3",
     "express": "^5.2.1",
+    "i": "^0.3.7",
     "jsonwebtoken": "^9.0.3",
-    "mongoose": "^9.1.5"
+    "mongoose": "^9.1.5",
+    "node-cron": "^4.2.1",
+    "npm": "^11.8.0"
   }
 }

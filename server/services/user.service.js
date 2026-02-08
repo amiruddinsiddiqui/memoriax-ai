@@ -8,7 +8,7 @@ export const userSignupService = async (user) => {
     } catch (e) {
         console.log(e)
         if (e.code === 11000) {
-            return res.status(400).json({ error: "Email already registered" });
+            throw new Error("Email already registered");
         }
         throw e;
     }
